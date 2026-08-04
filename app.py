@@ -1,5 +1,5 @@
 def main():
-    print("app v0.1.0")
+    print("app v1.0.0")
 
 if __name__ == "__main__":
     main()
